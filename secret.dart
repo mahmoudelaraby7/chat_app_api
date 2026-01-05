@@ -1,2 +1,0 @@
-import 'package:flutter/material.dart';
-const String openAiApiKey = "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";
